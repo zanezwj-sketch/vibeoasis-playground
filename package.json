@@ -1,0 +1,9 @@
+{
+  "name": "vibeoasis-playground",
+  "version": "1.0.0",
+  "description": "A sandbox for practising the VibeOasis claim flow. Independent utilities, one per directory.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}
